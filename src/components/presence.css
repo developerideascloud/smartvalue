@@ -1,0 +1,17 @@
+/* Branch locator on the contact page */
+.presence { scroll-margin-top: 0; }
+.presence .text-muted { color: #4d5a53; }
+.presence .offices { display: grid; grid-template-columns: repeat(2, 1fr); column-gap: 1.5rem; overflow: hidden; }
+/* Lines sit between rows only, so nothing is left hanging under the last one. */
+.presence .offices > li { margin-top: -1px; border-top: 1px solid rgb(16 61 43 / 0.2); }
+.presence .office { position: relative; display: flex; flex-direction: column; justify-content: center; width: 100%; min-height: 66px; padding: 0.5rem 0; text-align: left; transition: padding 0.35s var(--ease-out-soft); }
+.presence .office::before { content: ""; position: absolute; top: 50%; left: 0; width: 9px; height: 9px; margin-top: -4.5px; border-radius: 50%; background: var(--color-gold); transform: scale(0); transition: transform 0.35s var(--ease-out-soft); }
+.presence .office[aria-pressed="true"] { padding-left: 1.375rem; color: var(--color-forest); }
+.presence .office[aria-pressed="true"]::before { transform: none; }
+.presence .office:focus-visible { outline-offset: -3px; }
+@media (hover: hover) { .presence .office:hover { color: var(--color-forest); padding-left: 0.5rem; } .presence .office[aria-pressed="true"]:hover { padding-left: 1.375rem; } }
+@media (max-width: 1023.98px) { .presence .offices { max-height: 22rem; overflow-y: auto; } }
+@media (min-width: 1280px) { .presence .offices { grid-template-columns: repeat(3, 1fr); } }
+.presence .swap-in > * { animation: branch-in 0.5s var(--ease-out-soft) backwards; animation-delay: calc(var(--i, 0) * 60ms); }
+@keyframes branch-in { from { opacity: 0; transform: translateY(12px); } }
+@media (prefers-reduced-motion: reduce) { .presence .swap-in > * { animation-delay: 0s; } }

@@ -1,0 +1,948 @@
+[
+ {
+  "slugs": [
+   "nourish-wheat-grass-juice-1000-ml",
+   "nourish-wheat-grass-juice-500-ml"
+  ],
+  "line": {
+   "en": "A blended wheatgrass wellness juice.",
+   "hi": "व्हीटग्रास का मिश्रित वेलनेस जूस।"
+  },
+  "made": {
+   "en": "Wheatgrass, moringa leaf, amla and curry leaf juices",
+   "hi": "व्हीटग्रास, मोरिंगा पत्ती, आंवला और करी पत्ते का रस"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-karela-jamun-juice-1000-ml",
+   "nourish-karela-jamun-juice-500-ml"
+  ],
+  "line": {
+   "en": "A juice blend of karela and jamun, with no artificial additives.",
+   "hi": "करेला और जामुन का मिश्रित जूस, बिना कृत्रिम मिलावट के।"
+  },
+  "made": {
+   "en": "Karela (bitter gourd) juice and jamun seed extract",
+   "hi": "करेला का रस और जामुन के बीज का अर्क"
+  }
+ },
+ {
+  "slugs": [
+   "smartvalue-agro-booster-250-ml",
+   "smartvalue-agro-booster-500-ml"
+  ],
+  "line": {
+   "en": "A bio-stimulant for crops.",
+   "hi": "फसलों के लिए बायो-स्टिमुलेंट।"
+  },
+  "made": {
+   "en": "Amino acids",
+   "hi": "अमीनो एसिड"
+  }
+ },
+ {
+  "slugs": [
+   "smartvalue-agroveera-granules-1-kg",
+   "smartvalue-agroveera-granules-3-kg",
+   "smartvalue-agroveera-granules-5-kg"
+  ],
+  "line": {
+   "en": "Granular organic soil conditioner that helps plants take up nutrients and water.",
+   "hi": "दानेदार ऑर्गेनिक सॉइल कंडीशनर, जो पौधों को पोषक तत्व और पानी लेने में मदद करता है।"
+  },
+  "made": {
+   "en": "Organic and mineral substances",
+   "hi": "जैविक और खनिज पदार्थ"
+  },
+  "use": {
+   "en": "Apply to soil as per the recommended dose.",
+   "hi": "अनुशंसित मात्रा के अनुसार मिट्टी में डालें।"
+  }
+ },
+ {
+  "slugs": [
+   "smartvalue-agroveera-plus-500-ml"
+  ],
+  "line": {
+   "en": "Liquid plant input that supports root development and nutrient uptake.",
+   "hi": "लिक्विड प्रोडक्ट, जो जड़ों के विकास और पोषक तत्व लेने में सहायक है।"
+  }
+ },
+ {
+  "slugs": [
+   "smartvalue-agrolizer82-250ml",
+   "smartvalue-agrolizer82-500ml"
+  ],
+  "line": {
+   "en": "A non-ionic spray adjuvant that helps farm sprays spread evenly.",
+   "hi": "नॉन-आयनिक स्प्रे एडजुवेंट, जो खेत के स्प्रे को समान रूप से फैलने में मदद करता है।"
+  },
+  "made": {
+   "en": "Silicon-based adjuvant",
+   "hi": "सिलिकॉन आधारित एडजुवेंट"
+  }
+ },
+ {
+  "slugs": [
+   "smart-kavach-organic-fungicide-250-grms"
+  ],
+  "line": {
+   "en": "An organic fungicide and bio-stimulant for crops.",
+   "hi": "फसलों के लिए ऑर्गेनिक फंगीसाइड और बायो-स्टिमुलेंट।"
+  },
+  "made": {
+   "en": "Derived from Adhatoda vasica",
+   "hi": "अडूसा (Adhatoda vasica) से बना"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-women-care"
+  ],
+  "line": {
+   "en": "Ayurvedic tablets for women.",
+   "hi": "महिलाओं के लिए आयुर्वेदिक टैबलेट।"
+  },
+  "made": {
+   "en": "Eight ayurvedic herbs",
+   "hi": "आठ आयुर्वेदिक जड़ी-बूटियाँ"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-renal-care"
+  ],
+  "line": {
+   "en": "Ayurvedic tablets with herbal extracts.",
+   "hi": "हर्बल अर्क वाली आयुर्वेदिक टैबलेट।"
+  },
+  "made": {
+   "en": "Seven plant extracts",
+   "hi": "सात पौधों के अर्क"
+  }
+ },
+ {
+  "slugs": [
+   "ayurvedic-diabetic-care-tablets"
+  ],
+  "line": {
+   "en": "Tablets from the Nourish wellness range.",
+   "hi": "Nourish वेलनेस रेंज की टैबलेट।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-shatavari"
+  ],
+  "line": {
+   "en": "An Ayurvedic shatavari supplement.",
+   "hi": "शतावरी का आयुर्वेदिक सप्लीमेंट।"
+  },
+  "made": {
+   "en": "Shatavari",
+   "hi": "शतावरी"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-liver-care-tablets"
+  ],
+  "line": {
+   "en": "An Ayurvedic proprietary tablet with herbal ingredients.",
+   "hi": "हर्बल सामग्री वाली आयुर्वेदिक प्रोप्राइटरी टैबलेट।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-anti-ageing-cream"
+  ],
+  "line": {
+   "en": "A face cream with natural extracts.",
+   "hi": "प्राकृतिक अर्क वाली फेस क्रीम।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-instant-facepack"
+  ],
+  "line": {
+   "en": "A face pack for dull, tired-looking skin.",
+   "hi": "थकी और बेजान दिखने वाली त्वचा के लिए फेस पैक।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-under-eye-cream"
+  ],
+  "line": {
+   "en": "A cream for the delicate skin around the eyes.",
+   "hi": "आँखों के आसपास की नाज़ुक त्वचा के लिए क्रीम।"
+  },
+  "made": {
+   "en": "Natural botanicals",
+   "hi": "प्राकृतिक वनस्पति सामग्री"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-toner"
+  ],
+  "line": {
+   "en": "A face toner for everyday skincare.",
+   "hi": "रोज़ाना की स्किनकेयर के लिए फेस टोनर।"
+  },
+  "made": {
+   "en": "Rose, cucumber and green tea extract",
+   "hi": "गुलाब, खीरा और ग्रीन टी का अर्क"
+  },
+  "use": {
+   "en": "Spray directly on the face and let it absorb.",
+   "hi": "सीधे चेहरे पर स्प्रे करें और सूखने दें।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-moisturizer"
+  ],
+  "line": {
+   "en": "A daily face moisturizer with natural extracts.",
+   "hi": "प्राकृतिक अर्क वाला रोज़ाना का मॉइस्चराइज़र।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-cleanser"
+  ],
+  "line": {
+   "en": "A gentle face cleanser for all skin types.",
+   "hi": "हर तरह की त्वचा के लिए सौम्य क्लींज़र।"
+  },
+  "made": {
+   "en": "Botanical extracts and vitamins",
+   "hi": "वनस्पति अर्क और विटामिन"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-multifiber"
+  ],
+  "line": {
+   "en": "A combination of soluble and insoluble dietary fibre.",
+   "hi": "घुलनशील और अघुलनशील डाइटरी फाइबर का मिश्रण।"
+  },
+  "made": {
+   "en": "Guar, acacia, chicory root, apple, oats and wheat fibre",
+   "hi": "ग्वार, अकेशिया, चिकोरी रूट, सेब, ओट्स और गेहूँ का फाइबर"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-honey"
+  ],
+  "line": {
+   "en": "Pure and natural forest honey.",
+   "hi": "शुद्ध और प्राकृतिक जंगली शहद।"
+  },
+  "made": {
+   "en": "Forest honey",
+   "hi": "जंगली शहद"
+  },
+  "use": {
+   "en": "Add 1 to 2 teaspoons to warm water or tea, or to taste.",
+   "hi": "1 से 2 चम्मच गुनगुने पानी या चाय में, या स्वादानुसार मिलाएँ।"
+  }
+ },
+ {
+  "slugs": [
+   "cough-and-cold-syrup"
+  ],
+  "line": {
+   "en": "A syrup from the Nourish wellness range.",
+   "hi": "Nourish वेलनेस रेंज का सिरप।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-garlic-tablets"
+  ],
+  "line": {
+   "en": "Garlic supplement tablets.",
+   "hi": "लहसुन की सप्लीमेंट टैबलेट।"
+  },
+  "made": {
+   "en": "Garlic (Allium sativum) extract",
+   "hi": "लहसुन (Allium sativum) का अर्क"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-vitamin-b-complex-tablets"
+  ],
+  "line": {
+   "en": "A vitamin B complex tablet.",
+   "hi": "विटामिन B कॉम्प्लेक्स टैबलेट।"
+  },
+  "made": {
+   "en": "Vitamins B1, B2, B3, B5, B6, B7, B9 and B12",
+   "hi": "विटामिन B1, B2, B3, B5, B6, B7, B9 और B12"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-vitamin-c-chewable-tablets"
+  ],
+  "line": {
+   "en": "A chewable vitamin C tablet.",
+   "hi": "चबाने वाली विटामिन C टैबलेट।"
+  },
+  "made": {
+   "en": "Vitamin C, zinc and orange juice powder",
+   "hi": "विटामिन C, ज़िंक और संतरे के रस का पाउडर"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-vitamin-c-non-chewable-tablets"
+  ],
+  "line": {
+   "en": "A vitamin C tablet.",
+   "hi": "विटामिन C टैबलेट।"
+  },
+  "made": {
+   "en": "Vitamin C and orange juice powder",
+   "hi": "विटामिन C और संतरे के रस का पाउडर"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-quick-relief-roll-on"
+  ],
+  "line": {
+   "en": "A pocket-size roll-on.",
+   "hi": "जेब में रखने लायक रोल-ऑन।"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-haldi-powder-100-gms"
+  ],
+  "line": {
+   "en": "Turmeric powder for Indian cooking.",
+   "hi": "भारतीय खाने के लिए हल्दी पाउडर।"
+  },
+  "made": {
+   "en": "Turmeric",
+   "hi": "हल्दी"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-dhaniya-powder-100-gms"
+  ],
+  "line": {
+   "en": "Coriander powder for Indian cooking.",
+   "hi": "भारतीय खाने के लिए धनिया पाउडर।"
+  },
+  "made": {
+   "en": "Coriander",
+   "hi": "धनिया"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-mirchi-powder-100-gms"
+  ],
+  "line": {
+   "en": "Red chilli powder for Indian cooking.",
+   "hi": "भारतीय खाने के लिए लाल मिर्च पाउडर।"
+  },
+  "made": {
+   "en": "Chilli",
+   "hi": "मिर्च"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-jeera-powder-100-gms"
+  ],
+  "line": {
+   "en": "Cumin powder for Indian cooking.",
+   "hi": "भारतीय खाने के लिए जीरा पाउडर।"
+  },
+  "made": {
+   "en": "Cumin",
+   "hi": "जीरा"
+  }
+ },
+ {
+  "slugs": [
+   "naturals-garam-masala-100-gms"
+  ],
+  "line": {
+   "en": "An aromatic spice blend for Indian dishes.",
+   "hi": "भारतीय व्यंजनों के लिए खुशबूदार मसाला मिश्रण।"
+  },
+  "made": {
+   "en": "Blended spices",
+   "hi": "मिश्रित मसाले"
+  },
+  "use": {
+   "en": "For curries, paneer dishes, pulao and gravies.",
+   "hi": "करी, पनीर, पुलाव और ग्रेवी के लिए।"
+  }
+ },
+ {
+  "slugs": [
+   "smartvalue-immune-life-t-granules-250gm"
+  ],
+  "line": {
+   "en": "A blend of tea granules.",
+   "hi": "चाय के दानों का मिश्रण।"
+  },
+  "made": {
+   "en": "Tea granules",
+   "hi": "चाय के दाने"
+  }
+ },
+ {
+  "slugs": [
+   "smart-value-smartea-250gm"
+  ],
+  "line": {
+   "en": "SmartValue’s packaged tea.",
+   "hi": "स्मार्टवैल्यू की पैकेट चाय।"
+  },
+  "made": {
+   "en": "Tea",
+   "hi": "चाय"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-multivitamin-and-minerals-60-capsules"
+  ],
+  "line": {
+   "en": "Multivitamin and mineral capsules.",
+   "hi": "मल्टीविटामिन और मिनरल कैप्सूल।"
+  },
+  "made": {
+   "en": "Vitamins including D3, and minerals",
+   "hi": "D3 सहित विटामिन और मिनरल"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-noni-gold-facial-kit"
+  ],
+  "line": {
+   "en": "A facial kit from the Nurture range.",
+   "hi": "Nurture रेंज की फेशियल किट।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-fairness-cream-100gm"
+  ],
+  "line": {
+   "en": "A face cream from the Nurture range.",
+   "hi": "Nurture रेंज की फेस क्रीम।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-strawberry-lip-balm-10gm"
+  ],
+  "line": {
+   "en": "A strawberry lip balm.",
+   "hi": "स्ट्रॉबेरी लिप बाम।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-herbal-neem-tooth-paste-100gm"
+  ],
+  "line": {
+   "en": "A herbal toothpaste with neem.",
+   "hi": "नीम वाला हर्बल टूथपेस्ट।"
+  },
+  "made": {
+   "en": "Neem, babool and clove",
+   "hi": "नीम, बबूल और लौंग"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-ayurvedic-gel-toothpaste-100gm"
+  ],
+  "line": {
+   "en": "An ayurvedic gel toothpaste.",
+   "hi": "आयुर्वेदिक जेल टूथपेस्ट।"
+  },
+  "made": {
+   "en": "Clove (laung), babool and neem",
+   "hi": "लौंग, बबूल और नीम"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-moisturising-lotion-with-spf-15-100ml"
+  ],
+  "line": {
+   "en": "A moisturising lotion with SPF 15.",
+   "hi": "SPF 15 वाला मॉइस्चराइज़िंग लोशन।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-apricot-almond-scrub-125gm"
+  ],
+  "line": {
+   "en": "A face scrub with apricot and almond.",
+   "hi": "खुबानी और बादाम वाला फेस स्क्रब।"
+  },
+  "made": {
+   "en": "Apricot and almond",
+   "hi": "खुबानी और बादाम"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-neem-and-aloevera-face-wash-125ml"
+  ],
+  "line": {
+   "en": "A daily face wash with neem and aloe vera.",
+   "hi": "नीम और एलोवेरा वाला रोज़ाना का फेस वॉश।"
+  },
+  "made": {
+   "en": "Neem and aloe vera",
+   "hi": "नीम और एलोवेरा"
+  },
+  "use": {
+   "en": "Apply on a wet face, massage gently and rinse.",
+   "hi": "गीले चेहरे पर लगाएँ, हल्के हाथ से मलें और धो लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-herbal-hair-tonic-oil-100-ml"
+  ],
+  "line": {
+   "en": "A herbal hair tonic oil.",
+   "hi": "हर्बल हेयर टॉनिक ऑयल।"
+  },
+  "made": {
+   "en": "Amla, bhringraj, brahmi, jatamansi, neem and kapoor",
+   "hi": "आंवला, भृंगराज, ब्राह्मी, जटामांसी, नीम और कपूर"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-aloevera-soap-100-gm-set-of-5"
+  ],
+  "line": {
+   "en": "Aloe vera bathing soap, in a set of 5.",
+   "hi": "एलोवेरा नहाने का साबुन, 5 का सेट।"
+  },
+  "made": {
+   "en": "Aloe vera",
+   "hi": "एलोवेरा"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-new-green-apple-shampoo-with-aloe-vera-220-ml"
+  ],
+  "line": {
+   "en": "A shampoo with green apple and aloe vera.",
+   "hi": "ग्रीन एप्पल और एलोवेरा वाला शैम्पू।"
+  },
+  "made": {
+   "en": "Aloe vera and apple",
+   "hi": "एलोवेरा और सेब"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-anti-dandruff-shampoo-220-ml"
+  ],
+  "line": {
+   "en": "An anti-dandruff shampoo.",
+   "hi": "एंटी-डैंड्रफ शैम्पू।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-maha-bhringraj-ayurvedic-hair-oil-100-ml"
+  ],
+  "line": {
+   "en": "An ayurvedic bhringraj hair oil.",
+   "hi": "आयुर्वेदिक भृंगराज हेयर ऑयल।"
+  },
+  "made": {
+   "en": "Bhringraj",
+   "hi": "भृंगराज"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-red-onion-hair-oil-200-ml"
+  ],
+  "line": {
+   "en": "A red onion hair oil that helps reduce dryness and roughness.",
+   "hi": "लाल प्याज़ का हेयर ऑयल, जो रूखापन कम करने में मदद करता है।"
+  },
+  "made": {
+   "en": "Red onion",
+   "hi": "लाल प्याज़"
+  },
+  "use": {
+   "en": "Massage in and leave before washing.",
+   "hi": "मालिश करें और धोने से पहले कुछ देर लगा रहने दें।"
+  }
+ },
+ {
+  "slugs": [
+   "nurture-hand-wash-250ml"
+  ],
+  "line": {
+   "en": "A liquid hand wash.",
+   "hi": "लिक्विड हैंड वॉश।"
+  }
+ },
+ {
+  "slugs": [
+   "smart-wash-detergent-powder-700gm"
+  ],
+  "line": {
+   "en": "Detergent powder for laundry.",
+   "hi": "कपड़े धोने का डिटर्जेंट पाउडर।"
+  }
+ },
+ {
+  "slugs": [
+   "smart-shine-dishwash-bar-200gm-set-of-4"
+  ],
+  "line": {
+   "en": "Dishwash bar, in a set of 4.",
+   "hi": "बर्तन धोने का बार, 4 का सेट।"
+  },
+  "made": {
+   "en": "Lemon extracts",
+   "hi": "नींबू का अर्क"
+  },
+  "use": {
+   "en": "Use directly on a wet sponge or utensil and scrub.",
+   "hi": "गीले स्पंज या बर्तन पर सीधे लगाकर रगड़ें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-amla-juice-with-honey-500ml"
+  ],
+  "line": {
+   "en": "An amla drink with honey.",
+   "hi": "शहद वाला आंवला जूस।"
+  },
+  "made": {
+   "en": "Amla and honey",
+   "hi": "आंवला और शहद"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-aloevera-juice-with-honey-500ml",
+   "nourish-wheat-grass-juice-with-honey-500-ml"
+  ],
+  "line": {
+   "en": "An aloe vera juice with honey.",
+   "hi": "शहद वाला एलोवेरा जूस।"
+  },
+  "made": {
+   "en": "Aloe vera and honey",
+   "hi": "एलोवेरा और शहद"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-noni-gold-plus"
+  ],
+  "line": {
+   "en": "A noni juice blend with kokum, tulsi and mulethi.",
+   "hi": "कोकम, तुलसी और मुलेठी वाला नोनी जूस।"
+  },
+  "made": {
+   "en": "Noni, kokum, tulsi and mulethi",
+   "hi": "नोनी, कोकम, तुलसी और मुलेठी"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-noni-kokum-plus-1000ml",
+   "nourish-noni-kokum-plus-500ml"
+  ],
+  "line": {
+   "en": "A juice blend of noni and kokum.",
+   "hi": "नोनी और कोकम का मिश्रित जूस।"
+  },
+  "made": {
+   "en": "Noni and kokum",
+   "hi": "नोनी और कोकम"
+  },
+  "use": {
+   "en": "Mix 30 ml with a glass of water or another drink, as directed by a healthcare professional.",
+   "hi": "30 ml एक गिलास पानी या किसी अन्य पेय में मिलाकर, स्वास्थ्य विशेषज्ञ की सलाह के अनुसार लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-noni-premium-plus",
+   "nourish-noni-premium-plus-2"
+  ],
+  "line": {
+   "en": "A noni juice with kokum and ashwagandha.",
+   "hi": "कोकम और अश्वगंधा वाला नोनी जूस।"
+  },
+  "made": {
+   "en": "Noni fruit extract, kokum and ashwagandha",
+   "hi": "नोनी फल का अर्क, कोकम और अश्वगंधा"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-muscles-joint-pain-oil-100-ml"
+  ],
+  "line": {
+   "en": "A massage oil with herbal extracts.",
+   "hi": "हर्बल अर्क वाला मालिश का तेल।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-panch-tulsi-drops-20-ml"
+  ],
+  "line": {
+   "en": "Tulsi drops to add to water or tea.",
+   "hi": "पानी या चाय में डालने वाली तुलसी ड्रॉप्स।"
+  },
+  "made": {
+   "en": "Tulsi",
+   "hi": "तुलसी"
+  },
+  "use": {
+   "en": "Published directions: 2 to 3 drops in a glass of water or tea, 4 to 5 times.",
+   "hi": "प्रकाशित निर्देश: एक गिलास पानी या चाय में 2 से 3 बूँदें, 4 से 5 बार।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-energy-rush-chocolate-200gm",
+   "nourish-energy-rush-butter-scotch-200gm"
+  ],
+  "line": {
+   "en": "A flavoured energy drink powder.",
+   "hi": "फ्लेवर वाला एनर्जी ड्रिंक पाउडर।"
+  },
+  "use": {
+   "en": "Mix 1 scoop, about 30 g, in 200 ml of milk or water, once or twice daily.",
+   "hi": "1 स्कूप (लगभग 30 ग्राम) 200 ml दूध या पानी में मिलाकर दिन में एक या दो बार लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-protein-rich-chocolate-energy-supplement",
+   "nourish-protein-rich-butter-scotch-200gm"
+  ],
+  "line": {
+   "en": "A flavoured soy protein health drink.",
+   "hi": "फ्लेवर वाला सोया प्रोटीन हेल्थ ड्रिंक।"
+  },
+  "made": {
+   "en": "Soy protein, vitamins and minerals",
+   "hi": "सोया प्रोटीन, विटामिन और मिनरल"
+  },
+  "use": {
+   "en": "Mix 1 scoop, about 30 g, in 200 ml of milk or water, once or twice daily.",
+   "hi": "1 स्कूप (लगभग 30 ग्राम) 200 ml दूध या पानी में मिलाकर दिन में एक या दो बार लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-protein-life-vanilla-1-kg",
+   "nourish-protein-life-chocolate-1-kg"
+  ],
+  "line": {
+   "en": "A protein powder that combines plant and milk protein.",
+   "hi": "प्लांट और मिल्क प्रोटीन वाला प्रोटीन पाउडर।"
+  },
+  "made": {
+   "en": "Plant protein and milk protein",
+   "hi": "प्लांट प्रोटीन और मिल्क प्रोटीन"
+  },
+  "use": {
+   "en": "Add 1 scoop, about 30 g, to a glass of milk or water, as directed by a healthcare professional.",
+   "hi": "1 स्कूप (लगभग 30 ग्राम) एक गिलास दूध या पानी में मिलाकर, स्वास्थ्य विशेषज्ञ की सलाह के अनुसार लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-protein-powder-200gm",
+   "nourish-protein-powder-500gm"
+  ],
+  "line": {
+   "en": "A soy protein powder with vitamins and minerals.",
+   "hi": "विटामिन और मिनरल वाला सोया प्रोटीन पाउडर।"
+  },
+  "made": {
+   "en": "Soy protein",
+   "hi": "सोया प्रोटीन"
+  },
+  "use": {
+   "en": "Mix 1 scoop, about 30 g, in 200 ml of milk or water, once or twice daily, as directed by a healthcare professional.",
+   "hi": "1 स्कूप (लगभग 30 ग्राम) 200 ml दूध या पानी में मिलाकर दिन में एक या दो बार, स्वास्थ्य विशेषज्ञ की सलाह के अनुसार लें।"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-green-coffee-extracts-60-capsules"
+  ],
+  "line": {
+   "en": "Green coffee bean capsules.",
+   "hi": "ग्रीन कॉफी बीन्स के कैप्सूल।"
+  },
+  "made": {
+   "en": "Green coffee beans",
+   "hi": "ग्रीन कॉफी बीन्स"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-omega-3-fatty-acid-60-capsules"
+  ],
+  "line": {
+   "en": "Omega 3 fatty acid capsules.",
+   "hi": "ओमेगा 3 फैटी एसिड कैप्सूल।"
+  },
+  "made": {
+   "en": "Omega 3 fatty acid",
+   "hi": "ओमेगा 3 फैटी एसिड"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-spirulina-capsules-90-nos"
+  ],
+  "line": {
+   "en": "Spirulina capsules, in a pack of 90.",
+   "hi": "स्पिरुलिना कैप्सूल, 90 का पैक।"
+  },
+  "made": {
+   "en": "Spirulina",
+   "hi": "स्पिरुलिना"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-triple-source-calcium-tablets"
+  ],
+  "line": {
+   "en": "A calcium tablet from three sources.",
+   "hi": "तीन स्रोतों वाली कैल्शियम टैबलेट।"
+  },
+  "made": {
+   "en": "Calcium carbonate, calcium citrate malate and calcium gluconate",
+   "hi": "कैल्शियम कार्बोनेट, कैल्शियम साइट्रेट मैलेट और कैल्शियम ग्लूकोनेट"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-ashwagandha-90-capsule"
+  ],
+  "line": {
+   "en": "Ashwagandha capsules, in a pack of 90.",
+   "hi": "अश्वगंधा कैप्सूल, 90 का पैक।"
+  },
+  "made": {
+   "en": "Ashwagandha",
+   "hi": "अश्वगंधा"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-moringa-capsule"
+  ],
+  "line": {
+   "en": "Moringa capsules, in a pack of 90.",
+   "hi": "मोरिंगा कैप्सूल, 90 का पैक।"
+  },
+  "made": {
+   "en": "Moringa oleifera",
+   "hi": "मोरिंगा (Moringa oleifera)"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-calcium-100-tablets"
+  ],
+  "line": {
+   "en": "Calcium tablets, in a pack of 100.",
+   "hi": "कैल्शियम टैबलेट, 100 का पैक।"
+  },
+  "made": {
+   "en": "Calcium",
+   "hi": "कैल्शियम"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-neem-tablets-60"
+  ],
+  "line": {
+   "en": "Neem tablets, in a pack of 60.",
+   "hi": "नीम टैबलेट, 60 का पैक।"
+  },
+  "made": {
+   "en": "Neem (Azadirachta indica) leaf extract",
+   "hi": "नीम (Azadirachta indica) की पत्ती का अर्क"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-giloy-tablets-60"
+  ],
+  "line": {
+   "en": "Giloy tablets, in a pack of 60.",
+   "hi": "गिलोय टैबलेट, 60 का पैक।"
+  },
+  "made": {
+   "en": "Giloy (Tinospora cordifolia)",
+   "hi": "गिलोय (Tinospora cordifolia)"
+  }
+ },
+ {
+  "slugs": [
+   "nourish-iron-folic-acid-60-capsules"
+  ],
+  "line": {
+   "en": "Iron and folic acid capsules, in a pack of 60.",
+   "hi": "आयरन और फोलिक एसिड कैप्सूल, 60 का पैक।"
+  },
+  "made": {
+   "en": "Iron and folic acid",
+   "hi": "आयरन और फोलिक एसिड"
+  }
+ },
+ {
+  "slugs": [
+   "immunity-booster-tablet"
+  ],
+  "line": {
+   "en": "Ayurvedic proprietary tablets, in a pack of 60.",
+   "hi": "आयुर्वेदिक प्रोप्राइटरी टैबलेट, 60 का पैक।"
+  },
+  "made": {
+   "en": "Six herbal extracts",
+   "hi": "छह हर्बल अर्क"
+  }
+ }
+]

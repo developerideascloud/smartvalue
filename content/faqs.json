@@ -1,0 +1,1285 @@
+[
+ {
+  "id": "what-is-smartvalue",
+  "question": {
+   "en": "What is SmartValue?",
+   "hi": "स्मार्टवैल्यू क्या है?"
+  },
+  "answer": {
+   "en": "SmartValue Limited is an Indian direct selling company and an ISO 9001:2015 certified company. It sells its products directly to consumers and has a network across 500 cities.",
+   "hi": "स्मार्टवैल्यू लिमिटेड भारत की एक डायरेक्ट सेलिंग कंपनी है और ISO 9001:2015 प्रमाणित है। यह अपने प्रोडक्ट सीधे ग्राहकों को बेचती है और इसका नेटवर्क 500 शहरों में है।"
+  },
+  "alternatives": [
+   "smartvalue kya hai",
+   "tell me about smartvalue",
+   "what type of company is smartvalue",
+   "smart value company ke bare mein batao",
+   "about the company"
+  ],
+  "keywords": [
+   "about",
+   "company"
+  ],
+  "links": [
+   {
+    "en": "About SmartValue",
+    "hi": "स्मार्टवैल्यू के बारे में",
+    "href": "/about-us"
+   },
+   {
+    "en": "ISO certificate",
+    "hi": "ISO प्रमाणपत्र",
+    "href": "https://smartvalue.biz/wp-content/uploads/2022/07/iso-renewed.pdf"
+   }
+  ],
+  "source": "https://smartvalue.biz/about-us/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "what-does-smartvalue-do",
+  "question": {
+   "en": "What does SmartValue do?",
+   "hi": "स्मार्टवैल्यू क्या करती है?"
+  },
+  "answer": {
+   "en": "SmartValue sells health and wellness, personal and beauty care, home care, lifestyle and agriculture products, along with educational books and DVDs. Independent Business Associates can buy these products at the associate price and sell them at MRP.",
+   "hi": "स्मार्टवैल्यू हेल्थ और वेलनेस, पर्सनल और ब्यूटी केयर, होम केयर, लाइफस्टाइल और कृषि प्रोडक्ट के साथ शैक्षिक किताबें और DVD बेचती है। इंडिपेंडेंट बिज़नेस एसोसिएट इन्हें एसोसिएट मूल्य पर खरीदकर MRP पर बेच सकते हैं।"
+  },
+  "alternatives": [
+   "smartvalue kya karti hai",
+   "what is smartvalue business",
+   "smartvalue ka kaam kya hai",
+   "what is smartvalue work"
+  ],
+  "keywords": [
+   "business",
+   "do"
+  ],
+  "links": [
+   {
+    "en": "About SmartValue",
+    "hi": "स्मार्टवैल्यू के बारे में",
+    "href": "/about-us"
+   },
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   }
+  ],
+  "source": "https://smartvalue.biz/about-us/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "which-products",
+  "question": {
+   "en": "Which products are available?",
+   "hi": "कौन से प्रोडक्ट उपलब्ध हैं?"
+  },
+  "answer": {
+   "en": "The catalogue covers Health and Wellness, Personal Care, Beauty Care, Food and Beverages, Home Care, Agriculture, Lifestyle, and Educational Books and DVDs. Tell me a product name and I will show its details.",
+   "hi": "कैटलॉग में हेल्थ और वेलनेस, पर्सनल केयर, ब्यूटी केयर, फूड और बेवरेज, होम केयर, कृषि, लाइफस्टाइल और शैक्षिक किताबें व DVD शामिल हैं। किसी प्रोडक्ट का नाम बताइए, मैं उसकी जानकारी दिखाऊँगा।"
+  },
+  "alternatives": [
+   "what do you sell",
+   "kaun se product milte hain",
+   "list of products",
+   "smartvalue products"
+  ],
+  "keywords": [
+   "available",
+   "range"
+  ],
+  "links": [
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   },
+   {
+    "en": "Download the catalogue",
+    "hi": "कैटलॉग डाउनलोड करें",
+    "href": "https://smartvalue.biz/wp-content/uploads/2026/10/smartvalue-product-catalogue-_compressed.pdf"
+   }
+  ],
+  "source": "https://smartvalue.biz/products/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "explore-products",
+  "question": {
+   "en": "How can I explore products?",
+   "hi": "मैं प्रोडक्ट कैसे देख सकता हूँ?"
+  },
+  "answer": {
+   "en": "Open the Products page and choose a category, or search by name. Each product page shows its photo, MRP and published description. You can also browse the 60-page catalogue PDF.",
+   "hi": "प्रोडक्ट पेज खोलकर श्रेणी चुनें या नाम से खोजें। हर प्रोडक्ट पेज पर फोटो, MRP और प्रकाशित विवरण मिलता है। आप 60 पेज का कैटलॉग PDF भी देख सकते हैं।"
+  },
+  "alternatives": [
+   "how to see products",
+   "product kaise dekhe",
+   "browse products"
+  ],
+  "keywords": [
+   "explore",
+   "browse"
+  ],
+  "links": [
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   },
+   {
+    "en": "Download the catalogue",
+    "hi": "कैटलॉग डाउनलोड करें",
+    "href": "https://smartvalue.biz/wp-content/uploads/2026/10/smartvalue-product-catalogue-_compressed.pdf"
+   }
+  ],
+  "source": "https://smartvalue.biz/products/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "check-prices",
+  "question": {
+   "en": "How can I check product prices?",
+   "hi": "मैं प्रोडक्ट की कीमत कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "Type the product name here and I will look up its MRP. The full official price list is also on the website, with product codes. All prices are MRP.",
+   "hi": "यहाँ प्रोडक्ट का नाम लिखिए, मैं उसका MRP बता दूँगा। प्रोडक्ट कोड के साथ पूरी आधिकारिक प्राइस लिस्ट वेबसाइट पर भी है। सभी कीमतें MRP हैं।"
+  },
+  "alternatives": [
+   "product ki kimat kaise dekhe",
+   "where can i see mrp",
+   "check price"
+  ],
+  "keywords": [
+   "price",
+   "check"
+  ],
+  "links": [
+   {
+    "en": "Open the price list",
+    "hi": "प्राइस लिस्ट खोलें",
+    "href": "/products-price-list"
+   }
+  ],
+  "source": "https://smartvalue.biz/products-price-list/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "join-smartvalue",
+  "question": {
+   "en": "How can I join SmartValue?",
+   "hi": "मैं स्मार्टवैल्यू से कैसे जुड़ सकता हूँ?"
+  },
+  "answer": {
+   "en": "SmartValue suggests that you buy and use its products first. If you are satisfied, you can register online as an Independent Business Associate, free of cost:\n1. Open smartvalue.biz and choose Register.\n2. Fill in the online registration form and submit it.\n3. Note the unique Smart ID on the welcome message.\n4. Choose Submit to finish.\nThis is not a job, and no income is guaranteed.",
+   "hi": "स्मार्टवैल्यू की सलाह है कि पहले प्रोडक्ट खरीदकर इस्तेमाल करें। संतुष्ट होने पर आप इंडिपेंडेंट बिज़नेस एसोसिएट के रूप में ऑनलाइन, बिना किसी शुल्क के रजिस्टर कर सकते हैं:\n1. smartvalue.biz खोलें और Register चुनें।\n2. ऑनलाइन रजिस्ट्रेशन फ़ॉर्म भरकर जमा करें।\n3. वेलकम मैसेज में दी गई यूनिक स्मार्ट ID नोट करें।\n4. प्रक्रिया पूरी करने के लिए Submit चुनें।\nयह नौकरी नहीं है और इसमें किसी आय की गारंटी नहीं है।"
+  },
+  "alternatives": [
+   "how do i join",
+   "smartvalue kaise join kare",
+   "smartvalue se kaise jude",
+   "become a member",
+   "join karna hai",
+   "smartvalue mein kaise shamil ho",
+   "become an associate"
+  ],
+  "keywords": [
+   "join",
+   "associate",
+   "member"
+  ],
+  "links": [
+   {
+    "en": "Register online",
+    "hi": "ऑनलाइन रजिस्टर करें",
+    "href": "https://erp.svl.biz/registration/"
+   },
+   {
+    "en": "How to get associated",
+    "hi": "जुड़ने की प्रक्रिया",
+    "href": "/smart-opportunity/how-to-get-associated"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/how-to-get-associated/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "register",
+  "question": {
+   "en": "How can I register?",
+   "hi": "मैं रजिस्ट्रेशन कैसे करूँ?"
+  },
+  "answer": {
+   "en": "Use the Register option on the website, fill in the online form and submit it. A welcome message then shows your unique Smart ID. Choose Submit to finish. Registration is free of cost.",
+   "hi": "वेबसाइट पर Register विकल्प चुनें, ऑनलाइन फ़ॉर्म भरें और जमा करें। इसके बाद वेलकम मैसेज में आपकी यूनिक स्मार्ट ID दिखेगी। अंत में Submit चुनें। रजिस्ट्रेशन निःशुल्क है।"
+  },
+  "alternatives": [
+   "registration kaise kare",
+   "how to sign up",
+   "registration process",
+   "online registration form",
+   "create account"
+  ],
+  "keywords": [
+   "register"
+  ],
+  "links": [
+   {
+    "en": "Register online",
+    "hi": "ऑनलाइन रजिस्टर करें",
+    "href": "https://erp.svl.biz/registration/"
+   },
+   {
+    "en": "How to get associated",
+    "hi": "जुड़ने की प्रक्रिया",
+    "href": "/smart-opportunity/how-to-get-associated"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/how-to-get-associated/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "smart-id",
+  "question": {
+   "en": "What is a Smart ID?",
+   "hi": "स्मार्ट ID क्या है?"
+  },
+  "answer": {
+   "en": "A Smart ID is a unique six or seven digit number given to every associate who registers on the SmartValue website. Use it in all communication with SmartValue. IBAs use it to buy products at the associate price.",
+   "hi": "स्मार्ट ID छह या सात अंकों का यूनिक नंबर है, जो स्मार्टवैल्यू वेबसाइट पर रजिस्टर करने वाले हर एसोसिएट को मिलता है। स्मार्टवैल्यू से हर बातचीत में इसका उपयोग करें। इसी ID से IBA एसोसिएट मूल्य पर प्रोडक्ट खरीदते हैं।"
+  },
+  "alternatives": [
+   "smart id kya hai",
+   "what is my id number",
+   "smart id meaning"
+  ],
+  "keywords": [
+   "id"
+  ],
+  "links": [
+   {
+    "en": "How to get associated",
+    "hi": "जुड़ने की प्रक्रिया",
+    "href": "/smart-opportunity/how-to-get-associated"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/how-to-get-associated/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "what-is-iba",
+  "question": {
+   "en": "What is an Independent Business Associate?",
+   "hi": "इंडिपेंडेंट बिज़नेस एसोसिएट क्या होता है?"
+  },
+  "answer": {
+   "en": "An Independent Business Associate (IBA) is a person registered with SmartValue who buys products at the associate price and sells them at MRP. The difference is the merchandising profit. An IBA ship is not a job or a monthly income guarantee scheme, and no commission is paid for referring people.",
+   "hi": "इंडिपेंडेंट बिज़नेस एसोसिएट (IBA) स्मार्टवैल्यू में रजिस्टर्ड व्यक्ति है, जो एसोसिएट मूल्य पर प्रोडक्ट खरीदकर MRP पर बेचता है। दोनों का अंतर मर्चेंडाइज़िंग प्रॉफ़िट है। IBA होना नौकरी या मासिक आय की गारंटी योजना नहीं है, और लोगों को जोड़ने पर कोई कमीशन नहीं दिया जाता।"
+  },
+  "alternatives": [
+   "what is iba",
+   "iba kya hai",
+   "iba meaning",
+   "iba full form",
+   "independent business associate kaun hota hai"
+  ],
+  "keywords": [
+   "iba",
+   "independent"
+  ],
+  "links": [
+   {
+    "en": "Sales and Marketing Strategy",
+    "hi": "सेल्स और मार्केटिंग रणनीति",
+    "href": "/smart-opportunity/sales-and-marketing-strategy"
+   },
+   {
+    "en": "How to get associated",
+    "hi": "जुड़ने की प्रक्रिया",
+    "href": "/smart-opportunity/how-to-get-associated"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/sales-and-marketing-strategy/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "log-in",
+  "question": {
+   "en": "How can I log in?",
+   "hi": "मैं लॉग इन कैसे करूँ?"
+  },
+  "answer": {
+   "en": "Use the Login button in the site header. It opens SmartOffice, the associate portal, where you enter your own details. Never share your password or OTP with anyone, including in this chat.",
+   "hi": "वेबसाइट के ऊपर दिए Login बटन को चुनें। इससे एसोसिएट पोर्टल SmartOffice खुलेगा, जहाँ आप अपनी जानकारी भरें। अपना पासवर्ड या OTP किसी को न बताएँ, इस चैट में भी नहीं।"
+  },
+  "alternatives": [
+   "login kaise kare",
+   "sign in",
+   "smartoffice login",
+   "log in problem"
+  ],
+  "keywords": [
+   "login"
+  ],
+  "links": [
+   {
+    "en": "Open login",
+    "hi": "लॉग इन खोलें",
+    "href": "https://smartoffice.svl.biz/SmartOffice/Account/Login?returnUrl=%2FSmartOffice"
+   }
+  ],
+  "source": "https://smartvalue.biz/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "update-kyc",
+  "question": {
+   "en": "How can I update my KYC?",
+   "hi": "मैं अपना KYC कैसे अपडेट करूँ?"
+  },
+  "answer": {
+   "en": "Download the official KYC form from the Update KYC link, fill it in and send it to SmartValue. Smart Care on 1800-296-1133 can confirm the documents and where to send them. Please do not share ID numbers in this chat.",
+   "hi": "Update KYC लिंक से आधिकारिक KYC फ़ॉर्म डाउनलोड करें, भरें और स्मार्टवैल्यू को भेजें। कौन से दस्तावेज़ लगेंगे और कहाँ भेजने हैं, यह स्मार्ट केयर 1800-296-1133 पर बताएगा। कृपया इस चैट में पहचान नंबर न लिखें।"
+  },
+  "alternatives": [
+   "kyc kaise kare",
+   "kyc update",
+   "kyc form",
+   "submit kyc documents"
+  ],
+  "keywords": [
+   "kyc"
+  ],
+  "links": [
+   {
+    "en": "Open the KYC form",
+    "hi": "KYC फ़ॉर्म खोलें",
+    "href": "https://smartvalue.biz/wp-content/uploads/2021/05/KYC-ji-word_Curved.pdf"
+   },
+   {
+    "en": "Contact page",
+    "hi": "संपर्क पेज",
+    "href": "/contact"
+   }
+  ],
+  "source": "https://smartvalue.biz/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "locate-branch",
+  "question": {
+   "en": "How can I locate a branch?",
+   "hi": "मैं शाखा कैसे खोजूँ?"
+  },
+  "answer": {
+   "en": "Tell me your city, state or PIN code and I will look it up. The Contact page also has the full directory of 28 branch offices with directions.",
+   "hi": "अपना शहर, राज्य या PIN कोड बताइए, मैं शाखा खोज दूँगा। संपर्क पेज पर रास्ते की जानकारी के साथ सभी 28 शाखाओं की सूची भी है।"
+  },
+  "alternatives": [
+   "branch kaise khoje",
+   "branch list",
+   "find office near me",
+   "nearest branch"
+  ],
+  "keywords": [
+   "branch"
+  ],
+  "links": [
+   {
+    "en": "Find a branch",
+    "hi": "शाखा खोजें",
+    "href": "/contact#branches"
+   }
+  ],
+  "source": "https://smartvalue.biz/contact/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "contact-support",
+  "question": {
+   "en": "How can I contact customer support?",
+   "hi": "मैं ग्राहक सहायता से कैसे संपर्क करूँ?"
+  },
+  "answer": {
+   "en": "Smart Care is SmartValue’s customer support.\nToll free: 1800-296-1133\nLandline: 0124-4784784\nEmail: support@svpsl.in\nHours: 9:00 am to 6:30 pm, on all working days.",
+   "hi": "स्मार्ट केयर स्मार्टवैल्यू की ग्राहक सहायता है।\nटोल फ्री: 1800-296-1133\nलैंडलाइन: 0124-4784784\nईमेल: support@svpsl.in\nसमय: सभी कार्य दिवसों पर सुबह 9:00 से शाम 6:30 बजे तक।"
+  },
+  "alternatives": [
+   "customer care number",
+   "helpline number",
+   "customer care ka number kya hai",
+   "support phone number",
+   "toll free number",
+   "email address",
+   "sampark kaise kare",
+   "how to contact smartvalue",
+   "talk to a person"
+  ],
+  "keywords": [
+   "support",
+   "contact",
+   "number",
+   "phone",
+   "email"
+  ],
+  "links": [
+   {
+    "en": "Contact page",
+    "hi": "संपर्क पेज",
+    "href": "/contact"
+   }
+  ],
+  "source": "https://smartvalue.biz/contact/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "care-timings",
+  "question": {
+   "en": "What are customer care timings?",
+   "hi": "ग्राहक सेवा का समय क्या है?"
+  },
+  "answer": {
+   "en": "Smart Care is open from 9:00 am to 6:30 pm on all working days. The toll free number is 1800-296-1133.",
+   "hi": "स्मार्ट केयर सभी कार्य दिवसों पर सुबह 9:00 से शाम 6:30 बजे तक खुला रहता है। टोल फ्री नंबर 1800-296-1133 है।"
+  },
+  "alternatives": [
+   "customer care kab khulta hai",
+   "support hours",
+   "customer care time",
+   "office timing",
+   "when is customer care open"
+  ],
+  "keywords": [
+   "timing",
+   "hours",
+   "open"
+  ],
+  "links": [
+   {
+    "en": "Contact page",
+    "hi": "संपर्क पेज",
+    "href": "/contact"
+   }
+  ],
+  "source": "https://smartvalue.biz/contact/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "submit-complaint",
+  "question": {
+   "en": "How can I submit a complaint?",
+   "hi": "मैं शिकायत कैसे दर्ज करूँ?"
+  },
+  "answer": {
+   "en": "Write to the Grievance Officer, Mr. Trimurthy Ragi, at grievance@svpsl.in or call 0124-4784700. The Grievance page lists every officer. For general help, call Smart Care on 1800-296-1133.",
+   "hi": "शिकायत अधिकारी श्री त्रिमूर्ति रागी को grievance@svpsl.in पर लिखें या 0124-4784700 पर कॉल करें। शिकायत पेज पर सभी अधिकारियों की जानकारी है। सामान्य सहायता के लिए स्मार्ट केयर को 1800-296-1133 पर कॉल करें।"
+  },
+  "alternatives": [
+   "how can i raise a complaint",
+   "complaint kaise kare",
+   "shikayat kaise kare",
+   "register a grievance",
+   "i have a problem with my order"
+  ],
+  "keywords": [
+   "complaint",
+   "grievance"
+  ],
+  "links": [
+   {
+    "en": "Grievance page",
+    "hi": "शिकायत पेज",
+    "href": "/grievance"
+   }
+  ],
+  "source": "https://smartvalue.biz/grievance/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "download-catalogue",
+  "question": {
+   "en": "Where can I download the catalogue?",
+   "hi": "कैटलॉग कहाँ से डाउनलोड करूँ?"
+  },
+  "answer": {
+   "en": "The official October 2026 product catalogue is a PDF in the Download Center. You can open it directly below.",
+   "hi": "अक्टूबर 2026 का आधिकारिक प्रोडक्ट कैटलॉग डाउनलोड सेंटर में PDF के रूप में है। नीचे दिए लिंक से इसे सीधे खोल सकते हैं।"
+  },
+  "alternatives": [
+   "catalogue download",
+   "product catalogue pdf",
+   "catalog kahan milega"
+  ],
+  "keywords": [
+   "catalogue",
+   "brochure"
+  ],
+  "links": [
+   {
+    "en": "Download the catalogue",
+    "hi": "कैटलॉग डाउनलोड करें",
+    "href": "https://smartvalue.biz/wp-content/uploads/2026/10/smartvalue-product-catalogue-_compressed.pdf"
+   },
+   {
+    "en": "Download Center",
+    "hi": "डाउनलोड सेंटर",
+    "href": "/download-center"
+   }
+  ],
+  "source": "https://smartvalue.biz/download-center/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "current-offers",
+  "question": {
+   "en": "How can I check current offers?",
+   "hi": "मैं मौजूदा ऑफर कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "Ask me about the latest offers and I will read the official offers page for you. The page lists each combo with its code and MRP.",
+   "hi": "मुझसे नए ऑफर पूछिए, मैं आधिकारिक ऑफर पेज से जानकारी लाऊँगा। वहाँ हर कॉम्बो उसके कोड और MRP के साथ दिया है।"
+  },
+  "alternatives": [
+   "offer kaise dekhe"
+  ],
+  "keywords": [
+   "offer"
+  ],
+  "links": [
+   {
+    "en": "See offers",
+    "hi": "ऑफर देखें",
+    "href": "/offers"
+   }
+  ],
+  "source": "https://smartvalue.biz/offers/",
+  "verified": "2026-12-26",
+  "timeSensitive": true
+ },
+ {
+  "id": "training-schedule",
+  "question": {
+   "en": "Where is the training schedule?",
+   "hi": "ट्रेनिंग शेड्यूल कहाँ मिलेगा?"
+  },
+  "answer": {
+   "en": "SmartValue publishes its training calendar on the Training Schedule page as an image. Ask me for the training schedule and I will fetch the latest one.",
+   "hi": "स्मार्टवैल्यू अपना ट्रेनिंग कैलेंडर ट्रेनिंग शेड्यूल पेज पर चित्र के रूप में प्रकाशित करती है। मुझसे ट्रेनिंग शेड्यूल पूछिए, मैं सबसे नया कैलेंडर लाऊँगा।"
+  },
+  "alternatives": [],
+  "keywords": [
+   "training"
+  ],
+  "links": [
+   {
+    "en": "Training schedule",
+    "hi": "ट्रेनिंग शेड्यूल",
+    "href": "/training-schedule"
+   }
+  ],
+  "source": "https://smartvalue.biz/training-schedule/",
+  "verified": "2026-12-26",
+  "timeSensitive": true
+ },
+ {
+  "id": "rewards-recognition",
+  "question": {
+   "en": "What are rewards and recognition?",
+   "hi": "रिवॉर्ड और सम्मान क्या हैं?"
+  },
+  "answer": {
+   "en": "SmartValue recognises associates with ranks, pins, certificates, mementos and a listing on its website. Ranks such as Smart, Master, Star and Super Star depend on the sales incentive pairs completed in a year. For example, the Smart Achiever Pin is for 48 pairs in a year, where 1 pair is 100 Value Points.",
+   "hi": "स्मार्टवैल्यू अपने एसोसिएट को रैंक, पिन, सर्टिफ़िकेट, मोमेंटो और वेबसाइट पर नाम प्रकाशित करके सम्मानित करती है। स्मार्ट, मास्टर, स्टार और सुपर स्टार जैसी रैंक साल में पूरे किए गए सेल्स इंसेंटिव पेयर पर निर्भर हैं। जैसे, स्मार्ट अचीवर पिन साल में 48 पेयर पर मिलता है, जहाँ 1 पेयर 100 वैल्यू पॉइंट का है।"
+  },
+  "alternatives": [
+   "ranks and pins",
+   "rewards kya hain",
+   "smart achiever pin",
+   "recognition levels"
+  ],
+  "keywords": [
+   "rewards",
+   "recognition",
+   "rank",
+   "pin"
+  ],
+  "links": [
+   {
+    "en": "Rewards and Recognition",
+    "hi": "रिवॉर्ड और सम्मान",
+    "href": "/smart-opportunity/rewards-and-recognition"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/rewards-and-recognition/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "official-documents",
+  "question": {
+   "en": "How can I download official documents?",
+   "hi": "मैं आधिकारिक दस्तावेज़ कैसे डाउनलोड करूँ?"
+  },
+  "answer": {
+   "en": "The Download Center has the Certificate of Incorporation, GST certificate, FSSAI licence, PAN card, ISO certificate, Code of Conduct, magazines and forms.",
+   "hi": "डाउनलोड सेंटर में सर्टिफ़िकेट ऑफ़ इनकॉरपोरेशन, GST सर्टिफ़िकेट, FSSAI लाइसेंस, PAN कार्ड, ISO सर्टिफ़िकेट, आचार संहिता, मैगज़ीन और फ़ॉर्म उपलब्ध हैं।"
+  },
+  "alternatives": [
+   "gst certificate",
+   "fssai licence",
+   "certificate of incorporation",
+   "documents kahan milenge",
+   "company documents",
+   "download forms"
+  ],
+  "keywords": [
+   "documents",
+   "certificate",
+   "download",
+   "form"
+  ],
+  "links": [
+   {
+    "en": "Download Center",
+    "hi": "डाउनलोड सेंटर",
+    "href": "/download-center"
+   }
+  ],
+  "source": "https://smartvalue.biz/download-center/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "smart-opportunity",
+  "question": {
+   "en": "What is Smart Opportunity?",
+   "hi": "स्मार्ट अपॉर्चुनिटी क्या है?"
+  },
+  "answer": {
+   "en": "Smart Opportunity is the part of the website that explains how to work with SmartValue: the sales and marketing plan, how to get associated, and rewards and recognition. Earnings depend only on product sales. It is not a job and no income is guaranteed.",
+   "hi": "स्मार्ट अपॉर्चुनिटी वेबसाइट का वह भाग है जहाँ स्मार्टवैल्यू के साथ काम करने की जानकारी है: सेल्स और मार्केटिंग योजना, जुड़ने की प्रक्रिया, और रिवॉर्ड व सम्मान। कमाई केवल प्रोडक्ट की बिक्री पर निर्भर है। यह नौकरी नहीं है और आय की गारंटी नहीं है।"
+  },
+  "alternatives": [
+   "smart opportunity kya hai",
+   "business opportunity"
+  ],
+  "keywords": [
+   "opportunity"
+  ],
+  "links": [
+   {
+    "en": "Smart Opportunity",
+    "hi": "स्मार्ट अपॉर्चुनिटी",
+    "href": "/smart-opportunity"
+   },
+   {
+    "en": "Sales and Marketing Strategy",
+    "hi": "सेल्स और मार्केटिंग रणनीति",
+    "href": "/smart-opportunity/sales-and-marketing-strategy"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/sales-and-marketing-strategy/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "check-ingredients",
+  "question": {
+   "en": "How can I check product ingredients?",
+   "hi": "मैं प्रोडक्ट की सामग्री कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "Tell me the product name and I will show the ingredients SmartValue has published for it. Some products have none published online, so check the pack label too.",
+   "hi": "प्रोडक्ट का नाम बताइए, मैं उसकी वही सामग्री दिखाऊँगा जो स्मार्टवैल्यू ने प्रकाशित की है। कुछ प्रोडक्ट की सामग्री ऑनलाइन नहीं दी गई है, इसलिए पैक का लेबल भी देखें।"
+  },
+  "alternatives": [
+   "ingredients kaise dekhe",
+   "what is inside a product",
+   "samagri"
+  ],
+  "keywords": [
+   "ingredients"
+  ],
+  "links": [
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   },
+   {
+    "en": "Download the catalogue",
+    "hi": "कैटलॉग डाउनलोड करें",
+    "href": "https://smartvalue.biz/wp-content/uploads/2026/10/smartvalue-product-catalogue-_compressed.pdf"
+   }
+  ],
+  "source": "https://smartvalue.biz/products/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "product-categories",
+  "question": {
+   "en": "What product categories are available?",
+   "hi": "कौन सी प्रोडक्ट श्रेणियाँ उपलब्ध हैं?"
+  },
+  "answer": {
+   "en": "There are eight main categories: Health and Wellness, Personal Care, Agriculture, Food and Beverages, Home Care, Lifestyle, Beauty Care, and Educational Books and DVDs. Business support material (BSM) is listed separately.",
+   "hi": "आठ मुख्य श्रेणियाँ हैं: हेल्थ और वेलनेस, पर्सनल केयर, कृषि, फूड और बेवरेज, होम केयर, लाइफस्टाइल, ब्यूटी केयर, और शैक्षिक किताबें व DVD। बिज़नेस सपोर्ट मटेरियल (BSM) अलग से दिया गया है।"
+  },
+  "alternatives": [
+   "category list",
+   "types of products",
+   "product ki category"
+  ],
+  "keywords": [
+   "categories"
+  ],
+  "links": [
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   }
+  ],
+  "source": "https://smartvalue.biz/products/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "registered-office",
+  "question": {
+   "en": "Where is the registered office?",
+   "hi": "रजिस्टर्ड ऑफिस कहाँ है?"
+  },
+  "answer": {
+   "en": "SmartValue Limited, M-17, Second Floor, Lajpat Nagar – II, New Delhi – 110 024.",
+   "hi": "स्मार्टवैल्यू लिमिटेड, M-17, दूसरी मंज़िल, लाजपत नगर – II, नई दिल्ली – 110 024।"
+  },
+  "alternatives": [
+   "head office address",
+   "company ka address",
+   "registered address",
+   "head office kahan hai",
+   "corporate office"
+  ],
+  "keywords": [
+   "registered",
+   "office",
+   "address"
+  ],
+  "links": [
+   {
+    "en": "Contact page",
+    "hi": "संपर्क पेज",
+    "href": "/contact"
+   }
+  ],
+  "source": "https://smartvalue.biz/contact/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "agricultural-products",
+  "question": {
+   "en": "How can I find agricultural products?",
+   "hi": "मैं कृषि प्रोडक्ट कैसे खोजूँ?"
+  },
+  "answer": {
+   "en": "Open the Agriculture category. It includes Agroveera+ granules, Agroveera Plus liquid, Agrolizer82, Agro Booster and Smart Kavach organic fungicide, each with its pack size and MRP.",
+   "hi": "कृषि श्रेणी खोलें। इसमें Agroveera+ ग्रेन्यूल्स, Agroveera Plus लिक्विड, Agrolizer82, Agro Booster और Smart Kavach ऑर्गेनिक फंगीसाइड हैं, पैक साइज़ और MRP के साथ।"
+  },
+  "alternatives": [
+   "farming products",
+   "kheti ke product",
+   "kisan ke liye product",
+   "fertilizer",
+   "krishi product"
+  ],
+  "keywords": [
+   "agriculture",
+   "farming"
+  ],
+  "links": [
+   {
+    "en": "Agriculture products",
+    "hi": "कृषि प्रोडक्ट",
+    "href": "/product-category/agriculture"
+   }
+  ],
+  "source": "https://smartvalue.biz/product-category/agriculture/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "personal-care-products",
+  "question": {
+   "en": "How can I explore personal care products?",
+   "hi": "मैं पर्सनल केयर प्रोडक्ट कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "Open the Personal Care category for Nurture face wash, soap, shampoo, hair oil, toothpaste and hand wash. Cleanser, toner and creams are in Beauty Care.",
+   "hi": "Nurture फेस वॉश, साबुन, शैम्पू, हेयर ऑयल, टूथपेस्ट और हैंड वॉश के लिए पर्सनल केयर श्रेणी खोलें। क्लींज़र, टोनर और क्रीम ब्यूटी केयर में हैं।"
+  },
+  "alternatives": [
+   "skin care products",
+   "hair care products",
+   "nurture products"
+  ],
+  "keywords": [
+   "personal",
+   "skin",
+   "hair"
+  ],
+  "links": [
+   {
+    "en": "Personal care products",
+    "hi": "पर्सनल केयर प्रोडक्ट",
+    "href": "/product-category/personal-care"
+   },
+   {
+    "en": "Beauty care products",
+    "hi": "ब्यूटी केयर प्रोडक्ट",
+    "href": "/product-category/nourish-beauty-care"
+   }
+  ],
+  "source": "https://smartvalue.biz/product-category/personal-care/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "product-videos",
+  "question": {
+   "en": "Where can I find product videos?",
+   "hi": "प्रोडक्ट के वीडियो कहाँ मिलेंगे?"
+  },
+  "answer": {
+   "en": "Product films are in the video section of this homepage and on SmartValue’s official YouTube channel.",
+   "hi": "प्रोडक्ट के वीडियो इसी होमपेज के वीडियो सेक्शन में और स्मार्टवैल्यू के आधिकारिक YouTube चैनल पर हैं।"
+  },
+  "alternatives": [
+   "youtube channel",
+   "product ka video",
+   "watch videos"
+  ],
+  "keywords": [
+   "videos",
+   "youtube"
+  ],
+  "links": [
+   {
+    "en": "YouTube channel",
+    "hi": "YouTube चैनल",
+    "href": "https://www.youtube.com/SmartValueLimitedIndia"
+   }
+  ],
+  "source": "https://smartvalue.biz/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "company-achievements",
+  "question": {
+   "en": "How can I view company achievements?",
+   "hi": "मैं कंपनी की उपलब्धियाँ कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "The Awards page shows SmartValue’s awards and records, including the Dynergic Award 2025. The Achievers page lists associates recognised in each financial year.",
+   "hi": "पुरस्कार पेज पर स्मार्टवैल्यू के पुरस्कार और रिकॉर्ड हैं, जिनमें Dynergic Award 2025 भी शामिल है। अचीवर्स पेज पर हर वित्तीय वर्ष में सम्मानित एसोसिएट की सूची है।"
+  },
+  "alternatives": [
+   "awards won by smartvalue",
+   "smartvalue ke award",
+   "company achievements"
+  ],
+  "keywords": [
+   "achievements",
+   "awards",
+   "records"
+  ],
+  "links": [
+   {
+    "en": "Awards",
+    "hi": "पुरस्कार",
+    "href": "/awards"
+   },
+   {
+    "en": "Achievers",
+    "hi": "अचीवर्स",
+    "href": "/achievers"
+   }
+  ],
+  "source": "https://smartvalue.biz/awards/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "access-price-list",
+  "question": {
+   "en": "How can I access the price list?",
+   "hi": "मैं प्राइस लिस्ट कैसे देखूँ?"
+  },
+  "answer": {
+   "en": "Open the Products Price List page. You can search it by product name or code. If a price there differs from the product page, confirm it with Smart Care on 1800-296-1133.",
+   "hi": "प्रोडक्ट प्राइस लिस्ट पेज खोलें। वहाँ नाम या कोड से खोज सकते हैं। अगर कोई कीमत प्रोडक्ट पेज से अलग दिखे, तो स्मार्ट केयर से 1800-296-1133 पर पुष्टि करें।"
+  },
+  "alternatives": [
+   "rate list",
+   "price list pdf",
+   "price list kahan hai"
+  ],
+  "keywords": [
+   "price",
+   "list"
+  ],
+  "links": [
+   {
+    "en": "Open the price list",
+    "hi": "प्राइस लिस्ट खोलें",
+    "href": "/products-price-list"
+   }
+  ],
+  "source": "https://smartvalue.biz/products-price-list/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "grievance-officer",
+  "question": {
+   "en": "How can I contact a grievance officer?",
+   "hi": "मैं शिकायत अधिकारी से कैसे संपर्क करूँ?"
+  },
+  "answer": {
+   "en": "The Grievance Officer is Mr. Trimurthy Ragi.\nPhone: 0124-4784700\nEmail: grievance@svpsl.in\nThe Grievance page also lists the Chief Compliance Officer and the Nodal Officer.",
+   "hi": "शिकायत अधिकारी श्री त्रिमूर्ति रागी हैं।\nफ़ोन: 0124-4784700\nईमेल: grievance@svpsl.in\nशिकायत पेज पर मुख्य अनुपालन अधिकारी और नोडल अधिकारी की जानकारी भी है।"
+  },
+  "alternatives": [
+   "who is the grievance officer",
+   "nodal officer",
+   "compliance officer",
+   "shikayat adhikari"
+  ],
+  "keywords": [
+   "grievance",
+   "officer",
+   "nodal",
+   "compliance"
+  ],
+  "links": [
+   {
+    "en": "Grievance page",
+    "hi": "शिकायत पेज",
+    "href": "/grievance"
+   }
+  ],
+  "source": "https://smartvalue.biz/grievance/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "registration-cost",
+  "question": {
+   "en": "Is there a fee to join?",
+   "hi": "क्या जुड़ने का कोई शुल्क है?"
+  },
+  "answer": {
+   "en": "Registration is free of cost. You do not pay anything to become a SmartValue Independent Business Associate.",
+   "hi": "रजिस्ट्रेशन निःशुल्क है। स्मार्टवैल्यू का इंडिपेंडेंट बिज़नेस एसोसिएट बनने के लिए कोई शुल्क नहीं देना होता।"
+  },
+  "alternatives": [
+   "joining fee",
+   "registration fees kitni hai",
+   "is registration free",
+   "joining cost",
+   "join karne ke kitne paise lagte hain"
+  ],
+  "keywords": [
+   "fee",
+   "free",
+   "joining"
+  ],
+  "links": [
+   {
+    "en": "Register online",
+    "hi": "ऑनलाइन रजिस्टर करें",
+    "href": "https://erp.svl.biz/registration/"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/sales-and-marketing-strategy/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "joining-documents",
+  "question": {
+   "en": "Which documents are needed to become an associate?",
+   "hi": "एसोसिएट बनने के लिए कौन से दस्तावेज़ चाहिए?"
+  },
+  "answer": {
+   "en": "To activate the IBA membership you need a self-attested photo ID, a self-attested address proof, one passport size photograph and an age proof. You must be at least 18 years old.",
+   "hi": "IBA सदस्यता सक्रिय करने के लिए स्व-प्रमाणित फोटो पहचान पत्र, स्व-प्रमाणित पता प्रमाण, एक पासपोर्ट साइज़ फोटो और आयु प्रमाण चाहिए। आपकी उम्र कम से कम 18 वर्ष होनी चाहिए।"
+  },
+  "alternatives": [
+   "documents required for registration",
+   "minimum age to join",
+   "join karne ke liye kaun se document",
+   "age limit"
+  ],
+  "keywords": [
+   "age",
+   "proof",
+   "required"
+  ],
+  "links": [
+   {
+    "en": "How to get associated",
+    "hi": "जुड़ने की प्रक्रिया",
+    "href": "/smart-opportunity/how-to-get-associated"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/how-to-get-associated/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "income-guarantee",
+  "question": {
+   "en": "Is income guaranteed with SmartValue?",
+   "hi": "क्या स्मार्टवैल्यू में आय की गारंटी है?"
+  },
+  "answer": {
+   "en": "No. A SmartValue IBA ship is not an employment or job, and it is not a monthly income guarantee scheme. Income is directly proportionate to the sale of SmartValue products, and no commission is paid for referring people. If anyone promises you a job or fixed income, call 1800-296-1133.",
+   "hi": "नहीं। स्मार्टवैल्यू IBA होना नौकरी नहीं है और यह मासिक आय की गारंटी योजना भी नहीं है। आय सीधे प्रोडक्ट की बिक्री पर निर्भर है और लोगों को जोड़ने पर कोई कमीशन नहीं मिलता। अगर कोई नौकरी या निश्चित आय का वादा करे, तो 1800-296-1133 पर कॉल करें।"
+  },
+  "alternatives": [
+   "how much can i earn",
+   "guaranteed income",
+   "kitna paisa kama sakte hain",
+   "is it a job",
+   "monthly salary",
+   "will i get a job",
+   "kya naukri milegi"
+  ],
+  "keywords": [
+   "income",
+   "earn",
+   "job",
+   "salary",
+   "guarantee"
+  ],
+  "links": [
+   {
+    "en": "Sales and Marketing Strategy",
+    "hi": "सेल्स और मार्केटिंग रणनीति",
+    "href": "/smart-opportunity/sales-and-marketing-strategy"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/sales-and-marketing-strategy/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "returns-refunds",
+  "question": {
+   "en": "What is the exchange and refund policy?",
+   "hi": "एक्सचेंज और रिफंड नीति क्या है?"
+  },
+  "answer": {
+   "en": "The published policy allows an exchange within 180 days of purchase, or a refund of the product cost within 45 days if the products are returned in saleable condition with the original invoice. Company terms and conditions apply.",
+   "hi": "प्रकाशित नीति के अनुसार खरीद के 180 दिनों के भीतर एक्सचेंज हो सकता है, या 45 दिनों के भीतर प्रोडक्ट की कीमत का रिफंड मिल सकता है, बशर्ते प्रोडक्ट बेचने योग्य स्थिति में और मूल बिल के साथ लौटाए जाएँ। कंपनी के नियम और शर्तें लागू हैं।"
+  },
+  "alternatives": [
+   "how to return a product",
+   "refund kaise milega",
+   "product wapas kaise kare",
+   "exchange policy",
+   "return policy"
+  ],
+  "keywords": [
+   "refund",
+   "return",
+   "exchange"
+  ],
+  "links": [
+   {
+    "en": "Sales and Marketing Strategy",
+    "hi": "सेल्स और मार्केटिंग रणनीति",
+    "href": "/smart-opportunity/sales-and-marketing-strategy"
+   },
+   {
+    "en": "Contact page",
+    "hi": "संपर्क पेज",
+    "href": "/contact"
+   }
+  ],
+  "source": "https://smartvalue.biz/smart-opportunity/sales-and-marketing-strategy/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "buy-online",
+  "question": {
+   "en": "Can I buy products on this website?",
+   "hi": "क्या मैं इस वेबसाइट से प्रोडक्ट खरीद सकता हूँ?"
+  },
+  "answer": {
+   "en": "No. Products are listed on smartvalue.biz for information only, and the company does not sell through that website. Product pages link to the Smart Direct store. You can also ask your nearest branch.",
+   "hi": "नहीं। smartvalue.biz पर प्रोडक्ट केवल जानकारी के लिए दिए गए हैं और कंपनी उस वेबसाइट से बिक्री नहीं करती। प्रोडक्ट पेज पर Smart Direct स्टोर का लिंक है। आप अपनी नज़दीकी शाखा से भी पूछ सकते हैं।"
+  },
+  "alternatives": [
+   "how to buy",
+   "order online",
+   "product kaise kharide",
+   "place an order",
+   "where can i buy"
+  ],
+  "keywords": [
+   "buy",
+   "order",
+   "purchase"
+  ],
+  "links": [
+   {
+    "en": "See all products",
+    "hi": "सभी प्रोडक्ट देखें",
+    "href": "/products"
+   },
+   {
+    "en": "Find a branch",
+    "hi": "शाखा खोजें",
+    "href": "/contact#branches"
+   }
+  ],
+  "source": "https://smartvalue.biz/disclaimer/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "iso-certified",
+  "question": {
+   "en": "Is SmartValue ISO certified?",
+   "hi": "क्या स्मार्टवैल्यू ISO प्रमाणित है?"
+  },
+  "answer": {
+   "en": "Yes. SmartValue publishes its ISO 9001:2015 certificate on the website.",
+   "hi": "हाँ। स्मार्टवैल्यू ने अपना ISO 9001:2015 सर्टिफ़िकेट वेबसाइट पर प्रकाशित किया है।"
+  },
+  "alternatives": [
+   "iso certificate",
+   "is the company certified"
+  ],
+  "keywords": [
+   "iso",
+   "certified"
+  ],
+  "links": [
+   {
+    "en": "ISO certificate",
+    "hi": "ISO प्रमाणपत्र",
+    "href": "https://smartvalue.biz/wp-content/uploads/2022/07/iso-renewed.pdf"
+   }
+  ],
+  "source": "https://smartvalue.biz/about-us/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "loyalty-card",
+  "question": {
+   "en": "How do I get a loyalty card?",
+   "hi": "लॉयल्टी कार्ड कैसे मिलेगा?"
+  },
+  "answer": {
+   "en": "Register for a loyalty card through the online form linked below.",
+   "hi": "नीचे दिए ऑनलाइन फ़ॉर्म से लॉयल्टी कार्ड के लिए रजिस्टर करें।"
+  },
+  "alternatives": [
+   "loyalty card registration",
+   "loyalty customer"
+  ],
+  "keywords": [
+   "loyalty",
+   "card"
+  ],
+  "links": [
+   {
+    "en": "Loyalty card registration",
+    "hi": "लॉयल्टी कार्ड रजिस्ट्रेशन",
+    "href": "https://erp.svl.biz/registration/RegistrationForLoyaltyCustomer"
+   }
+  ],
+  "source": "https://smartvalue.biz/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "brands",
+  "question": {
+   "en": "Which brands does SmartValue have?",
+   "hi": "स्मार्टवैल्यू के कौन से ब्रांड हैं?"
+  },
+  "answer": {
+   "en": "SmartValue’s brands include Nourish for wellness, Nurture for personal and beauty care, Naturals for foods, and Agroveera, Agrolizer and Smart Kavach for agriculture.",
+   "hi": "स्मार्टवैल्यू के ब्रांड में वेलनेस के लिए Nourish, पर्सनल और ब्यूटी केयर के लिए Nurture, खाद्य पदार्थों के लिए Naturals, और कृषि के लिए Agroveera, Agrolizer और Smart Kavach शामिल हैं।"
+  },
+  "alternatives": [
+   "brand names",
+   "what is nourish brand",
+   "smartvalue ke brand"
+  ],
+  "keywords": [
+   "brands"
+  ],
+  "links": [
+   {
+    "en": "Brands",
+    "hi": "ब्रांड",
+    "href": "/brands"
+   }
+  ],
+  "source": "https://smartvalue.biz/brands/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "customer-reviews",
+  "question": {
+   "en": "Are there customer reviews?",
+   "hi": "क्या ग्राहकों के रिव्यू उपलब्ध हैं?"
+  },
+  "answer": {
+   "en": "I do not have verified customer ratings, so I cannot quote reviews. SmartValue publishes testimonial videos on its Testimonials page.",
+   "hi": "मेरे पास ग्राहकों की सत्यापित रेटिंग नहीं है, इसलिए मैं रिव्यू नहीं बता सकता। स्मार्टवैल्यू अपने टेस्टिमोनियल पेज पर अनुभव वीडियो प्रकाशित करती है।"
+  },
+  "alternatives": [
+   "customer reviews",
+   "ratings",
+   "logon ka review",
+   "is this product good"
+  ],
+  "keywords": [
+   "review",
+   "rating",
+   "testimonial"
+  ],
+  "links": [
+   {
+    "en": "Testimonial videos",
+    "hi": "अनुभव वीडियो",
+    "href": "/testimonials"
+   }
+  ],
+  "source": "https://smartvalue.biz/testimonials/",
+  "verified": "2026-12-26"
+ },
+ {
+  "id": "csr",
+  "question": {
+   "en": "What CSR work does SmartValue do?",
+   "hi": "स्मार्टवैल्यू कौन से CSR कार्य करती है?"
+  },
+  "answer": {
+   "en": "SmartValue’s CSR page shows blood donation, plantation, road safety and water conservation activities.",
+   "hi": "स्मार्टवैल्यू के CSR पेज पर रक्तदान, वृक्षारोपण, सड़क सुरक्षा और जल संरक्षण की गतिविधियाँ दी गई हैं।"
+  },
+  "alternatives": [
+   "social work",
+   "csr activity"
+  ],
+  "keywords": [
+   "csr"
+  ],
+  "links": [
+   {
+    "en": "CSR Activity",
+    "hi": "CSR गतिविधियाँ",
+    "href": "/csr-activity"
+   }
+  ],
+  "source": "https://smartvalue.biz/csr-activity/",
+  "verified": "2026-12-26"
+ }
+]
